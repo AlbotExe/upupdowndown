@@ -10,8 +10,8 @@ class Query():
         ##All gameIDs and imageIDs linked to specified gameID are requested from the IGDB
         self.coverResponse = (requests.post('https://api.igdb.com/v4/covers', 
                                             **{'headers': 
-                                               {'Client-ID': 'j6uq2tdmclc6yqhmy9pyzkxmmiagai', 
-                                                'Authorization': 'Bearer u1ly6f68082kvg2s4xqc8d78j62obp'},
+                                               {'Client-ID': '####', 
+                                                'Authorization': 'Bearer ####'},
                                                 'data': 'fields game, image_id; where game = '+self.gameID+';'})).json()
         self.coverIDs = []
         self.coverURLs = []
@@ -28,8 +28,8 @@ class Query():
         ##All gameIDs, game names and release dates similar to the inputted string are requested from the IGDB
         self.gameResponse = (requests.post('https://api.igdb.com/v4/games', 
                                            **{'headers': 
-                                              {'Client-ID': 'j6uq2tdmclc6yqhmy9pyzkxmmiagai', 
-                                               'Authorization': 'Bearer wdth1x317eebcljhds08iqk7092mex'},
+                                              {'Client-ID': '####', 
+                                               'Authorization': 'Bearer ####'},
                                                'data': 'search "'+self.searchedGame+'"; fields id, name, first_release_date;'})).json()
         self.resultIDs = []
         self.resultNames = []
