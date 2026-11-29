@@ -2,7 +2,7 @@
 
 ## Comprehensive videogame cataloguing and reviewing platform; to gaming what Letterboxd is to movies!
 
-Add games, sort them, review them, create lists, or even try *quick sort* to rank your games by just comparing two at a time! Export your reviews and share them with your friends over discord!
+Add games, sort them, review them, create lists, or even try *Quick Rank* to rank your games by just comparing two at a time! Export your reviews and share them with your friends over discord!
 
 # Gallery:
 <img width="1104" height="792" alt="image" src="https://github.com/user-attachments/assets/78ccd334-0b05-4d47-8385-410f9b0b403a" />
@@ -18,6 +18,9 @@ Add games, sort them, review them, create lists, or even try *quick sort* to ran
 <img width="404" height="458" alt="image" src="https://github.com/user-attachments/assets/24406a99-6932-4371-8217-b4c166d08417" />
 
 <img width="498" height="626" alt="image" src="https://github.com/user-attachments/assets/f7594148-f73f-4d77-9b28-6d7c75a2cca9" />
+
+<img width="418" height="378" alt="image" src="https://github.com/user-attachments/assets/0e67facb-f89f-4d30-bc0e-b93ca3f10e31" />
+
 
 # Development
 
