@@ -23,6 +23,6 @@ Add games, sort them, review them, create lists, or even try *quick sort* to ran
 
 Written predominantly in Python (Backend + CustomTKinter frontend), with SQLite to handle user data, and APIcalypse for game data. All code is my own and no LLMs were used in the creation of this application.
 
-#Note
+# Note
 
-Cloning this repo and attempting to run it through Python will not work. You will need to install quite a few libraries (maybe i'll make an install script someday), and apply for and IGDB API key. Most importantly, it is not actively maintained, so almost definitely no longer works. It serves only as an example of a full-stack project I've completed.
+The code to start the app is in *gui.py*. Cloning this repo and attempting to run it through Python will not work. You will need to install quite a few libraries (maybe i'll make an install script someday), and apply for an IGDB API key. Most importantly, it is not actively maintained, so almost definitely no longer works. It serves only as an example of a full-stack project I've completed.
